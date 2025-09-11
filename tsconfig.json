@@ -11,7 +11,7 @@
     // See also https://aka.ms/tsconfig/module
     //"module": "nodenext",
     "target": "ES2023", // Elige una versión moderna de JS
-    "lib": ["ES2023"],
+    //"lib": ["ES2023"],
     
     "esModuleInterop": true,
     
