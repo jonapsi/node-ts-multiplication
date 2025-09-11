@@ -1,0 +1,29 @@
+import { argv } from 'node:process';
+import yargs from 'yargs';
+import { hideBin } from 'yargs/helpers';
+export const yarg = yargs(hideBin(process.argv))
+    .option('b', {
+    alias: 'base',
+    type: 'number',
+    demandOption: true,
+    describe: 'Número a la cual perteneserá la tabla'
+})
+    .option('l', {
+    alias: 'limit',
+    type: 'number',
+    describe: 'limite hasta el cual se multiplicará',
+    default: 10,
+})
+    .option('s', {
+    alias: 'show',
+    type: 'boolean',
+    describe: 'Se imprime o no la tabla',
+    default: false,
+})
+    .check((argv, option) => {
+    if (argv.b < 1)
+        throw 'Error: base must be greater than 0';
+    return true;
+})
+    .parseSync();
+//# sourceMappingURL=yargs.plugin.js.map
