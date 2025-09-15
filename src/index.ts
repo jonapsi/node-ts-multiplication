@@ -7,6 +7,6 @@ import { ServerApp } from "./presentation/server-app.js";
 })();
 
 async function main() {
-    const {b: base, l:limit, s: show} = yarg;
-    console.log( ServerApp.run({ base, limit, show }) )
+    const {b: base, l:limit, s: show, n: name, d: destination} = yarg;
+    console.log( ServerApp.run({ base, limit, show, name, destination }) )
 }

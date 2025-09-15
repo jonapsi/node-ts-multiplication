@@ -22,6 +22,18 @@ export const yarg = yargs(hideBin(process.argv))
         describe:'Se imprime o no la tabla',
         default:false,
     })
+    .option('n', {
+        alias:'name',
+        type:'string',
+        default:'table',
+        describe:'File Name'
+    })
+    .option('d', {
+        alias: 'destination',
+        type:'string',
+        default:'/outputs',
+        describe:'file destination'
+    })
     .check( (argv: any, option: any) => {
         if (argv.b < 1 ) throw 'Error: base must be greater than 0';
         return true;

@@ -1,6 +1,8 @@
 import fs from 'fs';
 
 
+
+
 export interface SaveFileUserCase {
     execute: ( options: SaveFileOptions ) => boolean;
 }
@@ -21,7 +23,7 @@ export class SaveFile implements SaveFileUserCase {
     execute( {
         fileContent, 
         destination = 'outputs/multiplications',
-        fileName ='table',
+        fileName = 'tabla',
         }: SaveFileOptions): boolean {
 
             try {
